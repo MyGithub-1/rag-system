@@ -52,3 +52,4 @@ datasets/
 
 # Scripts
 upload_to_github.sh
+main.py
