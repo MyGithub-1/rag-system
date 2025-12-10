@@ -1,0 +1,54 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+env/
+venv/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Model cache files (can be large)
+.cache/
+models/
+*.bin
+*.pt
+*.pth
+
+# Logs
+*.log
+
+# Data files
+data/
+datasets/
+*.csv
+*.json
+*.parquet
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# UV cache
+.uv-cache/
+
+# Scripts
+upload_to_github.sh
