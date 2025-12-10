@@ -12,6 +12,7 @@ A RAG (Retrieval-Augmented Generation) system implementing hybrid retrieval and 
 ### 🔄 Reranking
 - TF-IDF reranking (stable and reliable)
 - Extensible support for neural reranking models (BGE, Cross-Encoder, etc.)
+- Configurable reranking models
 
 ### 📊 Multi-stage Retrieval Pipeline
 1. Stage 1: Hybrid retrieval to get candidate documents
