@@ -153,8 +153,3 @@ Issues and Pull Requests are welcome!
 ## License
 
 MIT License
-
-## Changelog
-
-- 2024-12-10: Implemented hybrid retrieval and multi-stage retrieval
-- 2024-12-10: Addressed cross-encoder NaN issues, added TF-IDF reranking
